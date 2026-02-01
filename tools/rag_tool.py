@@ -3,8 +3,8 @@
 import logging
 from pathlib import Path
 from typing import Any, Literal, Optional
-from langchain.tools import Tool
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_core.tools import Tool
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
 from config.settings import get_settings

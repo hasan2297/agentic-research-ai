@@ -3,7 +3,7 @@
 import logging
 from typing import Any, Optional
 import requests
-from langchain.tools import Tool
+from langchain_core.tools import Tool
 from pydantic import BaseModel, Field
 
 from config.settings import get_settings

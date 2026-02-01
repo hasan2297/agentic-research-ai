@@ -56,24 +56,24 @@ def check_ollama():
         )
 
         if result.returncode == 0:
-            print("✓ Ollama is installed and running")
+            print("[OK] Ollama is installed and running")
 
             # Check if llama3 is installed
             if "llama3" in result.stdout:
-                print("✓ llama3 model is available")
+                print("[OK] llama3 model is available")
             else:
-                print("\n⚠ llama3 model not found. Install with:")
+                print("\n[WARNING] llama3 model not found. Install with:")
                 print("  ollama pull llama3")
         else:
-            print("⚠ Ollama is installed but may not be running")
+            print("[WARNING] Ollama is installed but may not be running")
             print("  Start Ollama service and try again")
 
     except FileNotFoundError:
-        print("✗ Ollama not found. Please install from: https://ollama.ai")
+        print("[ERROR] Ollama not found. Please install from: https://ollama.ai")
     except subprocess.TimeoutExpired:
-        print("⚠ Ollama command timed out. Is the service running?")
+        print("[WARNING] Ollama command timed out. Is the service running?")
     except Exception as e:
-        print(f"⚠ Error checking Ollama: {e}")
+        print(f"[WARNING] Error checking Ollama: {e}")
 
 
 def download_arxiv_data():
@@ -93,10 +93,10 @@ def download_arxiv_data():
             print("Download failed. Creating sample dataset instead...")
             loader.create_sample_dataset()
 
-        print("✓ ArXiv data ready")
+        print("[OK] ArXiv data ready")
 
     except Exception as e:
-        print(f"✗ Error setting up ArXiv data: {e}")
+        print(f"[ERROR] Error setting up ArXiv data: {e}")
 
 
 def setup_vectorstore():
@@ -108,10 +108,10 @@ def setup_vectorstore():
 
         print("Creating vector store index...")
         rag_tool = create_rag_tool()
-        print("✓ Vector store initialized")
+        print("[OK] Vector store initialized")
 
     except Exception as e:
-        print(f"✗ Error initializing vector store: {e}")
+        print(f"[ERROR] Error initializing vector store: {e}")
         print("You can initialize it later by running the tools manually")
 
 
