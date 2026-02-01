@@ -139,7 +139,12 @@ Consider:
 2. Which source is most appropriate?
 3. Have you already searched both sources?
 
-Respond with your reasoning and the next action to take."""
+You MUST respond with valid JSON in this exact format:
+{
+  "reasoning": "your step-by-step reasoning for the decision",
+  "next_action": "search_web" OR "search_arxiv" OR "reflect" OR "finish",
+  "search_query": "optional query to use for search, or null"
+}"""
 
         user_prompt = f"""Query: {query}
 
@@ -323,7 +328,13 @@ Consider:
 3. Are multiple perspectives or sources represented?
 4. Are there any gaps in the information?
 
-Provide your assessment and decide if more information is needed."""
+You MUST respond with valid JSON in this exact format:
+{
+  "assessment": "your detailed assessment of the information quality",
+  "needs_more_info": true OR false,
+  "reasoning": "your reasoning for why more info is or isn't needed",
+  "suggested_action": "optional suggestion for next action, or null"
+}"""
 
         user_prompt = f"""Query: {query}
 
@@ -378,6 +389,13 @@ Generate a well-structured answer that:
 2. Synthesizes information from multiple sources
 3. Provides specific details and examples
 4. Acknowledges any limitations or gaps
+
+You MUST respond with valid JSON in this exact format:
+{
+  "answer": "your comprehensive answer to the query",
+  "key_points": ["point 1", "point 2", "point 3"],
+  "confidence": "high" OR "medium" OR "low"
+}
 
 Be clear, accurate, and informative."""
 
