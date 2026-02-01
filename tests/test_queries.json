@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "query": "What are the key innovations in the Transformer architecture?",
+    "category": "deep_learning",
+    "expected_topics": ["attention mechanism", "encoder-decoder", "self-attention", "multi-head attention"]
+  },
+  {
+    "id": 2,
+    "query": "How does BERT differ from GPT in terms of architecture and training?",
+    "category": "nlp",
+    "expected_topics": ["bidirectional", "autoregressive", "masked language modeling", "pre-training"]
+  },
+  {
+    "id": 3,
+    "query": "Explain the concept of residual connections in ResNet",
+    "category": "computer_vision",
+    "expected_topics": ["skip connections", "gradient flow", "deep networks", "identity mapping"]
+  },
+  {
+    "id": 4,
+    "query": "What are Generative Adversarial Networks and how do they work?",
+    "category": "generative_models",
+    "expected_topics": ["generator", "discriminator", "adversarial training", "game theory"]
+  },
+  {
+    "id": 5,
+    "query": "What is transfer learning and why is it important in deep learning?",
+    "category": "machine_learning",
+    "expected_topics": ["pre-trained models", "fine-tuning", "feature extraction", "domain adaptation"]
+  },
+  {
+    "id": 6,
+    "query": "How do attention mechanisms improve neural machine translation?",
+    "category": "nlp",
+    "expected_topics": ["sequence-to-sequence", "alignment", "context vector", "encoder-decoder"]
+  },
+  {
+    "id": 7,
+    "query": "What are the main challenges in training very deep neural networks?",
+    "category": "deep_learning",
+    "expected_topics": ["vanishing gradients", "overfitting", "computational cost", "optimization"]
+  },
+  {
+    "id": 8,
+    "query": "Explain the difference between supervised and unsupervised learning",
+    "category": "machine_learning",
+    "expected_topics": ["labeled data", "clustering", "classification", "representation learning"]
+  },
+  {
+    "id": 9,
+    "query": "What are convolutional neural networks and their applications?",
+    "category": "computer_vision",
+    "expected_topics": ["convolution", "pooling", "image recognition", "feature maps"]
+  },
+  {
+    "id": 10,
+    "query": "How does batch normalization help in training neural networks?",
+    "category": "deep_learning",
+    "expected_topics": ["internal covariate shift", "normalization", "training stability", "regularization"]
+  }
+]
